@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>You Have a Message!</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Playfair+Display:ital,wght@0,400;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Floating Hearts Background -->
+    <div class="hearts-bg" id="heartsBg"></div>
+
+    <!-- Page 1: Message Received -->
+    <div class="page active" id="page1">
+        <div class="message-card">
+            <div class="envelope-icon">💌</div>
+            <h1>You have received a message from:</h1>
+            <p class="sender">A Special Someone</p>
+            <button class="btn primary-btn" id="openMessageBtn">
+                Open Message
+            </button>
+        </div>
+    </div>
+
+    <!-- Page 2: reCAPTCHA Checkbox -->
+    <div class="page" id="page2">
+        <div class="recaptcha-card">
+            <div class="recaptcha-header">
+                <span class="recaptcha-logo">🔒</span>
+                <span>Security Check</span>
+            </div>
+            <div class="recaptcha-body">
+                <div class="checkbox-container" id="robotCheckbox">
+                    <div class="checkbox">
+                        <svg class="checkmark hidden" viewBox="0 0 24 24">
+                            <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z" />
+                        </svg>
+                    </div>
+                    <span>I'm not a robot</span>
+                </div>
+                <div class="recaptcha-brand">
+                    <div class="recaptcha-logo-img">
+                        <span style="color: #4285f4;">r</span><span style="color: #ea4335;">e</span><span
+                            style="color: #fbbc05;">C</span><span style="color: #4285f4;">A</span><span
+                            style="color: #34a853;">P</span><span style="color: #ea4335;">T</span><span
+                            style="color: #4285f4;">C</span><span style="color: #34a853;">H</span><span
+                            style="color: #ea4335;">A</span>
+                    </div>
+                    <div class="recaptcha-terms">Privacy - Terms</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Page 3: reCAPTCHA Image Grid -->
+    <div class="page" id="page3">
+        <div class="recaptcha-image-card">
+            <div class="recaptcha-image-header">
+                <p>Select all images of</p>
+                <h2>your ideal Valentine's date</h2>
+                <p class="subtext">Click verify once there are none left.</p>
+            </div>
+            <div class="image-grid" id="imageGrid">
+                <div class="grid-item" data-index="0">
+                    <img src="images/liam1.jpg" alt="Photo 1">
+                    <div class="selected-overlay">✓</div>
+                </div>
+                <div class="grid-item" data-index="1">
+                    <img src="images/liam2.jpg" alt="Photo 2">
+                    <div class="selected-overlay">✓</div>
+                </div>
+                <div class="grid-item" data-index="2">
+                    <img src="images/liam3.jpg" alt="Photo 3">
+                    <div class="selected-overlay">✓</div>
+                </div>
+                <div class="grid-item" data-index="3">
+                    <img src="images/liam4.jpg" alt="Photo 4">
+                    <div class="selected-overlay">✓</div>
+                </div>
+                <div class="grid-item" data-index="4">
+                    <img src="images/liam5.jpg" alt="Photo 5">
+                    <div class="selected-overlay">✓</div>
+                </div>
+                <div class="grid-item" data-index="5">
+                    <img src="images/liam6.jpg" alt="Photo 6">
+                    <div class="selected-overlay">✓</div>
+                </div>
+                <div class="grid-item" data-index="6">
+                    <img src="images/liam7.jpg" alt="Photo 7">
+                    <div class="selected-overlay">✓</div>
+                </div>
+                <div class="grid-item" data-index="7">
+                    <img src="images/liam8.jpg" alt="Photo 8">
+                    <div class="selected-overlay">✓</div>
+                </div>
+                <div class="grid-item" data-index="8">
+                    <img src="images/liam9.jpg" alt="Photo 9">
+                    <div class="selected-overlay">✓</div>
+                </div>
+            </div>
+            <div class="recaptcha-footer">
+                <button class="verify-btn" id="verifyBtn" disabled>VERIFY</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Page 4: The Proposal -->
+    <div class="page" id="page4">
+        <div class="proposal-card">
+            <h1 class="proposal-name">Jenna,</h1>
+            <h2 class="proposal-question">Will you be my Valentine?</h2>
+            <p class="proposal-signature">— Liam</p>
+            <div class="proposal-buttons">
+                <button class="btn yes-btn" id="yesBtn">Yes</button>
+                <button class="btn no-btn" id="noBtn">No</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Page 5: Celebration -->
+    <div class="page" id="page5">
+        <div class="confetti-container" id="confettiContainer"></div>
+        <div class="celebration-card">
+            <h1 class="celebration-title">I love you</h1>
+            <div class="heart-burst">♥</div>
+            <p class="celebration-message">Can't wait to spend Valentine's Day with you</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
